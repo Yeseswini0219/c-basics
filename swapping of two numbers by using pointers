@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main()
+{
+ int a,b,temp;
+ a=10,b=20;
+ printf("%d%d\n",a,b);
+ int*p*q
+ p=&a;
+ q=&b;
+ temp=*p;
+ *p=*q;
+ *q=temp;
+  print("%d%d\n",a,b);
+  return 0;
+ }
