@@ -1,0 +1,20 @@
+//prime number
+#include<stdio.h>
+int main()
+{
+  intn,a=1,fc=0,r;
+  printf("enter a number);
+  scanf("%d",&n);
+  while(a<=n)
+{
+  r=n%a;
+  if(r==0)
+  fc=fc+1;
+  a=a+1;
+}
+  if(fc==2)
+  printf("PRIME");
+  else
+  printf("NOT A PRIME);
+  return 0;
+}
